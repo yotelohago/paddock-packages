@@ -1,0 +1,7 @@
+[paddock-beta]
+name=Paddock (beta)
+baseurl=https://yotelohago.github.io/paddock-packages/rpm/beta
+enabled=1
+gpgcheck=0
+repo_gpgcheck=1
+gpgkey=https://yotelohago.github.io/paddock-packages/paddock.asc

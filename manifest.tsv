@@ -1,0 +1,12 @@
+pool/paddock_0.3.0-beta.1_amd64.deb	5fc3d26cabe9f3ed55c0b754b1f52f99d14837682ed9a49b67017384b538fafe	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock_0.3.0-beta.1_amd64.deb
+pool/paddock_0.3.0-beta.1_arm64.deb	d07113e6d5e1bbc485ea55d4c7ac69101d98ba78cbfd9a6f6b83eb93650a10c4	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock_0.3.0-beta.1_arm64.deb
+pool/paddock_0.3.0-beta.1_armv7.deb	2c1c1e456009d5506ebfd164d1c7335eb9dbfd8a172e9a6b46b6bbc8b843afa3	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock_0.3.0-beta.1_armv7.deb
+pool/paddock-readonly_0.3.0-beta.1_amd64.deb	4daed2aa2efd4260406e5225fc9f3f4ded476a1e90f6782b0e9c05ade1edb3e5	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock-readonly_0.3.0-beta.1_amd64.deb
+pool/paddock-readonly_0.3.0-beta.1_arm64.deb	503f2e15a0b5ab8294872cd3762396a50a7e2e3afc117bae8112cdabefdbb75f	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock-readonly_0.3.0-beta.1_arm64.deb
+pool/paddock-readonly_0.3.0-beta.1_armv7.deb	59ef1f60a5c9feda4fc9526506ffaa2a4d354d5f25906ddc2ff124499ca4f1c4	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock-readonly_0.3.0-beta.1_armv7.deb
+pool/paddock_0.3.0-beta.1_amd64.rpm	2364e75218e12f5f4fd152393d2af2d841a223bf2195372f14adb6fd57b67ab4	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock_0.3.0-beta.1_amd64.rpm
+pool/paddock_0.3.0-beta.1_arm64.rpm	354814b36c36c7af08968eee22274da24d13aebc3b45d474e2f5ad26d439c8ca	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock_0.3.0-beta.1_arm64.rpm
+pool/paddock_0.3.0-beta.1_armv7.rpm	b1d9fa4b32a6c8ee28165019563838e65b6a49fee1dd3c78b798259b6b293e29	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock_0.3.0-beta.1_armv7.rpm
+pool/paddock-readonly_0.3.0-beta.1_amd64.rpm	5c9aba13978f9f4eb8bf7e16a321d1a06cb6b5df02f627c5dc54043e03c229ac	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock-readonly_0.3.0-beta.1_amd64.rpm
+pool/paddock-readonly_0.3.0-beta.1_arm64.rpm	63670f67dc736238b3cf206790ac69a2deab4ac611af36b98faeffab8c9db293	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock-readonly_0.3.0-beta.1_arm64.rpm
+pool/paddock-readonly_0.3.0-beta.1_armv7.rpm	5980519bbbbab9ac6355da63d9df8156ba5e68070194cb0ee9e877694b8219e4	https://github.com/yotelohago/paddock/releases/download/v0.3.0-beta.1/paddock-readonly_0.3.0-beta.1_armv7.rpm

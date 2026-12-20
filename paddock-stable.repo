@@ -1,0 +1,7 @@
+[paddock-stable]
+name=Paddock (stable)
+baseurl=https://yotelohago.github.io/paddock-packages/rpm/stable
+enabled=1
+gpgcheck=0
+repo_gpgcheck=1
+gpgkey=https://yotelohago.github.io/paddock-packages/paddock.asc

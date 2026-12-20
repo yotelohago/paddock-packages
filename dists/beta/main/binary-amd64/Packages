@@ -1,0 +1,37 @@
+Package: paddock-readonly
+Architecture: amd64
+Version: 0.3.0~beta.1
+Priority: optional
+Section: admin
+Maintainer: Paddock maintainers <noreply@github.com>
+Installed-Size: 27345
+Conflicts: paddock
+Replaces: paddock
+Filename: pool/paddock-readonly_0.3.0-beta.1_amd64.deb
+Size: 11311780
+MD5sum: 8960c5f97f3ce1bc5510edce32e6a3e7
+SHA1: 63b1143a80e41dacddc061ab4f3135384cca530a
+SHA256: 4daed2aa2efd4260406e5225fc9f3f4ded476a1e90f6782b0e9c05ade1edb3e5
+SHA512: 5ee757a4269fba1c4cb50b6910458c9ecbbabf8c5bc1abf2568605a6d4f23acc62d74096ab42d722916bebe710d89d36de2beb3f44666f2dd6a6f21ddb5e97b0
+Homepage: https://github.com/yotelohago/paddock
+Description: Paddock read-only agent: reports status, inventory and services to your
+ Paddock hub. Built without a command runner: it cannot change the machine.
+
+Package: paddock
+Architecture: amd64
+Version: 0.3.0~beta.1
+Priority: optional
+Section: admin
+Maintainer: Paddock maintainers <noreply@github.com>
+Installed-Size: 27477
+Conflicts: paddock-readonly
+Filename: pool/paddock_0.3.0-beta.1_amd64.deb
+Size: 11367424
+MD5sum: 2de73a27af1bf487d41182cd87c2dc84
+SHA1: 83794fd886ca04b526701c3dae692e72832f8f6e
+SHA256: 5fc3d26cabe9f3ed55c0b754b1f52f99d14837682ed9a49b67017384b538fafe
+SHA512: 51e4be6eb4df529dd5bddf3781d9c431f1d9d307ce2044f9c4a10516b14afa7de367a7b579f5d33dc64858434ea8c6ab580b89f002838ee931d0cc3eb3660630
+Homepage: https://github.com/yotelohago/paddock
+Description: Paddock agent and hub: self-hosted fleet status, inventory and signed
+ commands for macOS, Linux and Windows machines.
+

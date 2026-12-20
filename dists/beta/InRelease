@@ -1,0 +1,56 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 arm64 armhf
+Codename: beta
+Components: main
+Date: Sun, 20 Dec 2026 06:01:58 +0000
+Description: Paddock beta
+Label: Paddock
+Origin: Paddock
+Suite: beta
+MD5Sum:
+ cfa2a47bf45fc2fe723cae288ef807c1             1528 main/binary-amd64/Packages
+ 34ee8ff94c7745884b28043fc582b7f3              796 main/binary-amd64/Packages.gz
+ d5565a1a4f7f33ae00c54c6601a1128d             1528 main/binary-arm64/Packages
+ 1c0bf99686f458a2f0c9291c7934bc1f              801 main/binary-arm64/Packages.gz
+ 0bf642262555c7a4860da16dae634672             1528 main/binary-armhf/Packages
+ 5bcbb5bbc2e60361062f98f75ed94366              801 main/binary-armhf/Packages.gz
+SHA1:
+ fb849ca3b225526b26b6be66ec50fda0b2b83697             1528 main/binary-amd64/Packages
+ ba1021d023266851f27eac77553338b2a96bcffc              796 main/binary-amd64/Packages.gz
+ 148acc8048b0b564f9f10c1456736928f04fd9f2             1528 main/binary-arm64/Packages
+ 7f128cd8a4853d8b3e2249c973b0fff9bdafa501              801 main/binary-arm64/Packages.gz
+ 45ad2b4c4d4fe8086c6f7c0f176e1684f96c669d             1528 main/binary-armhf/Packages
+ f49000f03bf6de96c8a958586da0ab19ebdd02ac              801 main/binary-armhf/Packages.gz
+SHA256:
+ 555281b9213383685b07d4cb415ab438138c2833f25470acfd54747d7c38afd4             1528 main/binary-amd64/Packages
+ ba40d7767debe4ade647722a6b101a17706415e3e5cbfc29fd9829598bd3aa72              796 main/binary-amd64/Packages.gz
+ a2f6670e6d5b0af1ebb16aa9084e0ef481f13cc2a989de847bc59643860fdb14             1528 main/binary-arm64/Packages
+ f805268d29861efa1f546ad8ae62ae0e32c901c5da7175fe90018de75ebd6295              801 main/binary-arm64/Packages.gz
+ 44de5298a7a917c55a6ef3fe808399b787d47b1a561b87efe6598ba38b809d9c             1528 main/binary-armhf/Packages
+ 06bcb0b4de124252e52055d5706e22c4159e36339d8b62a85563606ba021e257              801 main/binary-armhf/Packages.gz
+SHA512:
+ 9cb1566da39e12e97f10f6eaeeddfbe03af9145f29b18f6a18234635b0e806f677c1dfcce7e40de90af75b3579cad6a71bd2a36446ce5368847d87b6fb93eddb             1528 main/binary-amd64/Packages
+ 36fd1fae3bd8556efd52b02b899802c156b07a54967471799faa45d41b686c806d6ac9aab5c40b760037d2fd213db31344af1d197707fc9c10367f8b91d88ece              796 main/binary-amd64/Packages.gz
+ b2b0b232ba32f1b59864841479ce15356be6e0577a8abfeed5759773de114ad3a0cf2edf12a7a1df39aa4f9b27888daa905a220437bebcf133b56d516b2a2891             1528 main/binary-arm64/Packages
+ 76c7061db66da522d1c1b12a94e0508e271c69fd00e73970fce193733ad7be106554f032542886a342ceeda83ce7f8e9d0cd5cec0d124d5be74d721f70c75a5a              801 main/binary-arm64/Packages.gz
+ 73bf671ee66d6d777d24075e7a4e9367e16a9a4ead62501c664c103212999033a54d79d7dc47a1adb5bf3dc947696eb1b293692ad3d2c76a6a45dbfbfa679b08             1528 main/binary-armhf/Packages
+ 39e44c402efa1e9adf444f56546a126f39dc5d70b74f417a66de569a0b0e1f146cc87e7dbc36482717ad83e39d5b191a1777aa64d5b11e7d4d4c3b43b5052bb8              801 main/binary-armhf/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAEBCAA5FiEEYN2jBpE5kHsIxgqOqITd1aLR96EFAmsnb1cbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEKiE3dWi0fehRBcQAJLzdhuQhh92U77IpvJU
+1p8UK7BhKoW6gVSMup6RrmWXNDXXgHAB5BqJ9XLwAClWhOxgagNFAyXOHTyYd8JC
+iua5l4it7+1uMh4FQToEhrrJQicc437llNRflqu9W8W5wAaw11oL2Lsph2RNC97K
+KB0Ayt1ixlTn7v6KMNU6i5eXsCnihu5Udi60MsNcw2tFz/bIBX4NCT7H+xesB9QY
+LTH7dbMMsWJzNFrEcnntWXSX0fK9T+dYJvP1bib2cWFQt3voSyONvq476vOFK75R
+2ymHnTWlapOgtyyqOw1EwN0gSjf8g5GHp0WPq8Cxz37U3kCh6bafSK73IDIpoJe4
+WxHeFM7zjo4tgaBEnQ59wHM/wy0HPkkvYhSgxt0bzjJjuZ7uOOOMZ7KqIbQLT97R
+Aa3CIsbuoDMps1HcULdHSwU9x9wyuZq0iXSpt+y4e9Z5Qv/yR7trECqCHsUx/FZl
+TRLE0GADlh8B8+S3NjiVkr07r94i30uJAcf42zLh86SU3BLbRHpreB1JN07eW9/R
+JkqQjygVNEeGbYP77wVIdctV9F8hnbefX2kWqx+20pXVmbBixsoBIHoY9FqCyV8U
+j2zR/8XKSy9c95feZsEDff4WJn5n2x9nDNxu9AOyyQ4RMWUVqrOxB4zUHOVWSYZG
+klmPYIrWavbZVVdol2POEdES
+=v4cV
+-----END PGP SIGNATURE-----
